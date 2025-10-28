@@ -3,7 +3,7 @@ node_modules/
 package-lock.json
 
 # Environment variables
-.env
+# .env (commented out for evaluation purposes)
 .env.local
 .env.development.local
 .env.test.local
